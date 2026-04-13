@@ -1,0 +1,24 @@
+server:
+  port: 8082
+
+spring:
+  application:
+    name: documents-service
+  datasource:
+    url: jdbc:postgresql://localhost:5432/workpulse
+    username: workpulse
+    password: workpulse
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+
+lucene:
+  index-path: ./lucene-index
+
+ollama:
+  base-url: http://localhost:11434
